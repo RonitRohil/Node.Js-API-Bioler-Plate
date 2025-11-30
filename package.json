@@ -1,0 +1,39 @@
+{
+  "name": "node.js-api-bioler-plate",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/RonitRohil/Node.Js-API-Bioler-Plate#readme",
+  "bugs": {
+    "url": "https://github.com/RonitRohil/Node.Js-API-Bioler-Plate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RonitRohil/Node.Js-API-Bioler-Plate.git"
+  },
+  "license": "ISC",
+  "author": "Ronit Jain",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.16.1",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "prisma": "^5.16.1",
+    "winston": "^3.18.3",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  }
+}
