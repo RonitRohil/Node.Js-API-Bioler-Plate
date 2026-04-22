@@ -17,7 +17,7 @@ exports.register = async (data) => {
         data: { email: parsed.email, name: parsed.name, password: hashed },
     });
 
-    return { status: true, message: "User registered", user };
+    return { status: true, message: "User registered", user: { id: user.id, email: user.email, name: user.name } };
 };
 
 exports.login = async (data) => {
